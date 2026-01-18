@@ -1,0 +1,13 @@
+{
+  "name": "serverless-web-app-aws",
+  "version": "1.0.0",
+  "description": "Serverless Web Application on AWS",
+  "main": "backend/lambda/index.js",
+  "scripts": {
+    "test": "jest",
+    "test:coverage": "jest --coverage"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}

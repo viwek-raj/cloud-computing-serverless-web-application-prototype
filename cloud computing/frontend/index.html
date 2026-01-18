@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Serverless Web Application</title>
+  <link rel="stylesheet" href="css/base.css" />
+</head>
+<body>
+  <h1>Serverless Web Application</h1>
+
+  <section>
+    <h2>Create Item</h2>
+    <input id="name" placeholder="Item Name" />
+    <input id="price" placeholder="Price" type="number" />
+    <button onclick="createItem()">Create</button>
+  </section>
+
+  <section>
+    <h2>Items</h2>
+    <button onclick="loadItems()">Refresh</button>
+    <ul id="items"></ul>
+  </section>
+
+  <script src="js/api.js"></script>
+</body>
+</html>

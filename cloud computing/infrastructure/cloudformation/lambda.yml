@@ -1,0 +1,8 @@
+Resources:
+  AppLambda:
+    Type: AWS::Lambda::Function
+    Properties:
+      Handler: index.handler
+      Runtime: nodejs18.x
+      Timeout: 10
+      MemorySize: 256
